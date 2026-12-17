@@ -42,3 +42,13 @@ About 25 visualisations are included, 10 of them interactive (Plotly).
 ## How to Run
 1. Download the repository and keep the dataset file in the same folder as the notebook.
 2. Install the libraries:
+3. Install the libraries by running this command: `pip install pandas numpy matplotlib seaborn plotly scipy jupyter`
+4. Open `INDIAN_STOCK_MARKET_ANALYSIS_IMPROVED.ipynb` in Jupyter and choose **Kernel > Restart & Run All**.
+
+Note: the interactive Plotly charts do not display in GitHub's preview. Run the notebook locally or in Colab to use them.
+
+## Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, Jupyter Notebook
+
+## Disclaimer
+This project is for educational purposes only. Historical results do not guarantee future performance and are not investment advice.
